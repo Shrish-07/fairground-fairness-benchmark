@@ -1,0 +1,4 @@
+paper_id,dataset_accessible,code_accessible,env_specified,seeds_fixed,
+hyperparameters_disclosed,preprocessing_defined,results_reproduced,
+output_deviation_pct,missing_steps_count,reproducibility_score
+fairground_2025,Yes,Yes,Yes,Yes,Yes,Partially,Yes,0.01,1,Fully reproducible
